@@ -1,0 +1,23 @@
+# Python cache and environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.myenv/
+myenv
+*.env
+*.egg-info/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Model checkpoints and results
+result/
+*.pt
+*.pth
+# Data folders
+image/
+gt_image/
+# OS files
+.DS_Store
+Thumbs.db
