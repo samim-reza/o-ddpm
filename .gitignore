@@ -18,6 +18,8 @@ result/
 # Data folders
 image/
 gt_image/
+trainA/
+trainB/
 # OS files
 .DS_Store
 Thumbs.db
