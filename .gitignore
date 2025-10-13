@@ -16,8 +16,8 @@ result/
 *.pt
 *.pth
 # Data folders
-image/
-gt_image/
+# image/
+# gt_image/
 trainA/
 trainB/
 # OS files
