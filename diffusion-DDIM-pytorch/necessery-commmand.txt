@@ -1,0 +1,17 @@
+To generate images, run:
+python3 generate.py -cp ./checkpoint/custom.pth --device cuda:0
+
+Basic generation:
+python3 generate.py -cp ./checkpoint/custom.pth
+
+Save generated images to a file:
+python3 generate.py -cp ./checkpoint/custom.pth -sp ./generated_images.png
+
+Use DDIM sampler (faster):
+python3 generate.py -cp ./checkpoint/custom.pth --sampler ddim --steps 50 -sp ./generated_images.png
+
+Generate more/fewer images:
+python3 generate.py -cp ./checkpoint/custom.pth -bs 8
+
+Show only final result (not the denoising process):
+python3 generate.py -cp ./checkpoint/custom.pth --result_only -sp ./result.png

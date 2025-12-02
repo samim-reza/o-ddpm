@@ -1,0 +1,58 @@
+### model params
+Model:
+  in_channels: 3
+  out_channels: 3
+  model_channels: 128
+  attention_resolutions: [2, ]
+  num_res_blocks: 2
+  dropout: 0.1
+  channel_mult: [1, 2, 2, 2]
+  conv_resample: True
+  num_heads: 4
+
+### dataset params
+Dataset:
+  # Dataset type must be 'custom'
+  dataset: "custom"
+  # Folder of data sets. This parameter can be a list with different folders.
+  # All images in the list with suffixes in `suffix` in the folder will be loaded.
+  data_path: "./gt_image"
+  # Specify the image size as needed
+  image_size: [ 32, 32 ]
+
+  # What is the mode of the image. Must be one of {'RGB', 'L', 'CMYK'}.
+  mode: "RGB"
+  # Decide what suffix to load for the image.
+  suffix: ["png", "jpg"]
+
+  # parameters for torch.utils.data.DataLoader
+  batch_size: 16
+  shuffle: True
+  drop_last: False
+  pin_memory: True
+  num_workers: 4
+
+### trainer params
+Trainer:
+  # sample time steps
+  T: 1000
+  beta: [0.0001, 0.02]
+
+
+### callback params
+Callback:
+  # The save path for checkpoint.
+  filepath: "./checkpoint/custom.pth"
+  # Frequency of checkpoint saving.
+  save_freq: 1
+
+### train params
+device: "cuda:0"
+epochs: 250
+# Whether to continue training, True or False
+consume: False
+# If continue training, which checkpoint to load
+consume_path: "./checkpoint/custom.pth"
+
+### optimizer params
+lr: 0.0002

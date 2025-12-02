@@ -1,25 +1,53 @@
-# Python cache and environment
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-env/
+# Python Environment
+myenv/
+myvenv/
 venv/
-.myenv/
-myenv
-*.env
-*.egg-info/
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-# Model checkpoints and results
-result/
+env/
+.env/
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Checkpoints
+checkpoints/
 *.pt
 *.pth
-# Data folders
-# image/
-# gt_image/
+*.ckpt
+
+# Datasets
+data/
+cifar-10-batches-py/
+*.tar.gz
+*.png
+
+# Generated Images
+samples/
+ddpm_comp_image/
+ddpm_frac_gen_image/
+ddpm_gen_image/
+gt_image/
+gt_image_100/
+image/
+image_100/
+result/
 trainA/
 trainB/
-# OS files
+kaggle-found/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
 .DS_Store
 Thumbs.db
